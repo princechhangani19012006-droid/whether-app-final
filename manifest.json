@@ -1,0 +1,25 @@
+{
+  "name": "Marvel Weather Universe",
+  "short_name": "MW Universe",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a101c",
+  "theme_color": "#0a101c",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "small.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "lang": "en",
+  "description": "Personal weather, air quality and hourly and daily forecasts.",
+  "prefer_related_applications": false
+}
